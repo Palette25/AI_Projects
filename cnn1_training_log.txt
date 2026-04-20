@@ -1,0 +1,10 @@
+Epoch 1/10, Loss: 0.3918, Accuracy: 96.0000
+Epoch 2/10, Loss: 0.1132, Accuracy: 97.7400
+Epoch 3/10, Loss: 0.0738, Accuracy: 98.1300
+Epoch 4/10, Loss: 0.0577, Accuracy: 98.2100
+Epoch 5/10, Loss: 0.0492, Accuracy: 98.4200
+Epoch 6/10, Loss: 0.0429, Accuracy: 98.4000
+Epoch 7/10, Loss: 0.0388, Accuracy: 98.3500
+Epoch 8/10, Loss: 0.0351, Accuracy: 98.5500
+Epoch 9/10, Loss: 0.0316, Accuracy: 98.6700
+Epoch 10/10, Loss: 0.0290, Accuracy: 98.7200
